@@ -13,7 +13,7 @@ group :development, :test do
   gem "rubocop-rake", "~> 0.7.1"
   gem "rubocop-rspec", "~> 3.10"
   gem "simplecov", "~> 1.3.0"
-  gem "webmock", "~> 3.9"
+  gem "webmock", "~> 4.2"
 end
 
 # The gem's dependencies are specified in the gemspec
