@@ -170,6 +170,8 @@ module Alexandria
             log.info { "Turning off piggybacking for this provider" }
             prefs.variable_named("piggyback").new_value = false
             retry
+          elsif ex.message.include?("10007")
+            raise ConnectionError
           end
 
           raise ex
