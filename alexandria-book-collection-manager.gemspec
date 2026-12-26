@@ -47,7 +47,7 @@ Gem::Specification.new do |spec|
   spec.require_paths = ["lib"]
   spec.rdoc_options = ["--main", "README.md"]
 
-  spec.add_dependency "alexandria-zoom", ["~> 0.6.0"]
+  spec.add_dependency "alexandria-zoom", ["~> 0.6.3"]
   spec.add_dependency "csv", "~> 3.2"
   spec.add_dependency "gettext", ["~> 3.1"]
   spec.add_dependency "gstreamer", "~> 4.4.0"
